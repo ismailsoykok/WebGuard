@@ -1,0 +1,37 @@
+ .\.venv\Scripts\Activate.ps1
+
+{
+  "target": "http://127.0.0.1:4000/api/search?q=test",
+  "param": "q",
+  "usePythonModule": true,
+  "extraArgs": ["--dbms=SQLite","--level=4","--risk=2","--random-agent"],
+  "timeoutMs": 180000
+}
+
+{
+  "target": "http://127.0.0.1:4000/api/comments",
+  "param": "content"
+}
+
+
+{
+  "target": "http://127.0.0.1:4000/api/auth/login",
+  "param": "username",
+  "usePythonModule": true,
+  "extraArgs": [
+    "--dbms=SQLite",
+    "--data={\"username\":\"' OR '1'='1\",\"password\":\"pass\"}",
+    "--headers=Content-Type: application/json",
+    "--level=5",
+    "--risk=3",
+    "--random-agent",
+    "--batch",
+    "--ignore-code=401"
+  ],
+  "timeoutMs": 300000
+}
+
+
+
+
+

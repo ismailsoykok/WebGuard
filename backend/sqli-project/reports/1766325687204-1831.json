@@ -1,0 +1,30 @@
+{
+  "id": "1766325687204-1831",
+  "target": "https://ismailsoykok.online",
+  "param": "username",
+  "args": [
+    "-u",
+    "https://ismailsoykok.online",
+    "-p",
+    "username",
+    "--batch",
+    "--level=1",
+    "--risk=1",
+    "--threads=1",
+    "--flush-session",
+    "--data",
+    "{\"username\":\"' OR '1'='1\",\"password\":\"pass\"}",
+    "--level",
+    "5",
+    "--risk",
+    "3",
+    "--random-agent"
+  ],
+  "usedCommand": "python C:\\Users\\ismai\\Masaüstü\\React Apps\\webguard\\backend\\sqli-project\\sqlmap\\sqlmap.py",
+  "exitCode": 0,
+  "startedAt": 1766325687204,
+  "endedAt": 1766325688093,
+  "durationMs": 889,
+  "findings": [],
+  "rawLength": 1281
+}

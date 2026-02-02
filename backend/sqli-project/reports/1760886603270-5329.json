@@ -1,0 +1,26 @@
+{
+  "id": "1760886603270-5329",
+  "target": "http://127.0.0.1:3000/?id=1",
+  "param": "id",
+  "args": [
+    "-u",
+    "http://127.0.0.1:3000/?id=1",
+    "-p",
+    "id",
+    "--batch",
+    "--level=1",
+    "--risk=1",
+    "--threads=1",
+    "--flush-session",
+    "--level=2",
+    "--threads",
+    "2"
+  ],
+  "usedCommand": "python -m sqlmap",
+  "exitCode": 1,
+  "startedAt": 1760886603270,
+  "endedAt": 1760886603326,
+  "durationMs": 56,
+  "findings": [],
+  "rawLength": 169
+}

@@ -1,0 +1,38 @@
+{
+  "id": "1760890277764-6410",
+  "target": "http://127.0.0.1:4000/api/comments",
+  "param": "content",
+  "args": [
+    "-u",
+    "http://127.0.0.1:4000/api/comments",
+    "-p",
+    "content",
+    "--batch",
+    "--level=1",
+    "--risk=1",
+    "--threads=1",
+    "--flush-session",
+    "--data",
+    "{\"author\":\"attacker\",\"content\":\"1\"}",
+    "--level",
+    "4",
+    "--risk",
+    "2",
+    "--random-agent"
+  ],
+  "usedCommand": "python C:\\Users\\ismai\\Masaüstü\\webguard\\backend\\sqli-project\\sqlmap\\sqlmap.py",
+  "exitCode": 0,
+  "startedAt": 1760890277764,
+  "endedAt": 1760890307817,
+  "durationMs": 30053,
+  "findings": [
+    {
+      "type": "error-hints",
+      "hints": [
+        "sql error",
+        "mysql"
+      ]
+    }
+  ],
+  "rawLength": 17315
+}

@@ -1,0 +1,28 @@
+{
+  "id": "1760890219123-8182",
+  "target": "http://127.0.0.1:4000",
+  "param": "q",
+  "args": [
+    "-u",
+    "http://127.0.0.1:4000",
+    "-p",
+    "q",
+    "--batch",
+    "--level=1",
+    "--risk=1",
+    "--threads=1",
+    "--flush-session",
+    "--level",
+    "4",
+    "--risk",
+    "2",
+    "--random-agent"
+  ],
+  "usedCommand": "python C:\\Users\\ismai\\Masaüstü\\webguard\\backend\\sqli-project\\sqlmap\\sqlmap.py",
+  "exitCode": 0,
+  "startedAt": 1760890219123,
+  "endedAt": 1760890219921,
+  "durationMs": 798,
+  "findings": [],
+  "rawLength": 1105
+}

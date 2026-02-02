@@ -1,0 +1,12 @@
+XSS Test Report - 2025-12-21T14:37:44.568Z
+Target: https://ismailsoykok.online
+Param: content
+PageUrl: N/A
+Summary: Reflected=false, ReflectedUnescaped=false, Stored=false, StoredUnescaped=false
+
+Per Payload Results:
+<img src=x onerror=alert(1)> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+"><script>alert(1)</script> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+'><svg/onload=alert(1)> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+<iframe srcdoc="<script>alert(1)</script>"></iframe> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+<img src=x onerror=console.log('x')> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false

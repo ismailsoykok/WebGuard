@@ -1,0 +1,30 @@
+{
+  "id": "1763389848935-4173",
+  "target": "http://localhost:5173",
+  "param": "username",
+  "args": [
+    "-u",
+    "http://localhost:5173",
+    "-p",
+    "username",
+    "--batch",
+    "--level=1",
+    "--risk=1",
+    "--threads=1",
+    "--flush-session",
+    "--data",
+    "{\"username\":\"' OR '1'='1\",\"password\":\"pass\"}",
+    "--level",
+    "5",
+    "--risk",
+    "3",
+    "--random-agent"
+  ],
+  "usedCommand": "python C:\\Users\\ismai\\Masaüstü\\webguard\\backend\\sqli-project\\sqlmap\\sqlmap.py",
+  "exitCode": 0,
+  "startedAt": 1763389848935,
+  "endedAt": 1763389851804,
+  "durationMs": 2869,
+  "findings": [],
+  "rawLength": 1581
+}

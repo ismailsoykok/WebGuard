@@ -1,0 +1,25 @@
+XSS Test Report - 2026-01-09T08:26:14.528Z
+Target: https://ismailsoykok.online
+Param: content
+PageUrl: N/A
+Summary: Reflected=false, ReflectedUnescaped=false, Stored=false, StoredUnescaped=false
+
+Per Payload Results:
+<script>alert(123);</script> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+<ScRipT>alert("XSS");</ScRipT> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+<script>alert("hellox worldss");</script> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+</script><script>alert(1)</script> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+"'><script>alert("XSS")</script> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+<IMG SRC=javascript:alert('XSS')> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+<img src=x onerror=alert(1)> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+<iframe src=javascript:alert(1)> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+<svg onload=alert(1)> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+<input onfocus=alert(1) autofocus> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+<body onload=alert('XSS')> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+<a href="javascript:alert(1)">X</a> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+<form><button formaction=javascript:alert(1)>CLICK</button></form> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+<meta http-equiv="refresh" content="0;javascript:alert(1)"> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+<object data=javascript:alert(1)> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+<embed src="javascript:alert(1)"> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+<script src="data:text/javascript,alert(1)"></script> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false
+<svg><script>alert(1)</script></svg> => Reflected: false, ReflectedUnescaped: false, Stored: false, StoredUnescaped: false

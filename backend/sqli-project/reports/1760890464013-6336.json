@@ -1,0 +1,37 @@
+{
+  "id": "1760890464013-6336",
+  "target": "http://127.0.0.1:4000/api/search?q=test",
+  "param": "q",
+  "args": [
+    "-u",
+    "http://127.0.0.1:4000/api/search?q=test",
+    "-p",
+    "q",
+    "--batch",
+    "--level=1",
+    "--risk=1",
+    "--threads=1",
+    "--flush-session",
+    "--level",
+    "4",
+    "--risk",
+    "2",
+    "--random-agent"
+  ],
+  "usedCommand": "python C:\\Users\\ismai\\Masaüstü\\webguard\\backend\\sqli-project\\sqlmap\\sqlmap.py",
+  "exitCode": 0,
+  "startedAt": 1760890464013,
+  "endedAt": 1760890471378,
+  "durationMs": 7365,
+  "findings": [
+    {
+      "type": "parameter-vulnerable",
+      "parameter": "q"
+    },
+    {
+      "type": "note",
+      "note": "sqlmap indicated possible vulnerability"
+    }
+  ],
+  "rawLength": 4472
+}
